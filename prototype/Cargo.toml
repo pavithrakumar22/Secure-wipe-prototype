@@ -1,0 +1,14 @@
+[workspace]
+members = ["clean", "purge", "destroy", "clean-lite", "purge-lite", "destroy-lite"]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+license = "UNLICENSED"
+name = "secure-wipe-prototype"
+version = "0.1.0"
+
+[workspace.dependencies]
+rand = "0.8"
+walkdir = "2.4"
+trash = "3"

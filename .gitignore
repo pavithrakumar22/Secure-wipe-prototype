@@ -1,0 +1,40 @@
+# Rust
+/target/
+**/*.rs.bk
+Cargo.lock
+
+# Node/Next.js
+node_modules/
+.next/
+dist/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Misc
+*.swp
+*.swo
+*.tmp
+
+# Ignore build artifacts
+prototype/**/target/
+prototype/**/debug/
+prototype/**/release/
+prototype-frontend/.next/
+prototype-frontend/node_modules/
+prototype-frontend/dist/
